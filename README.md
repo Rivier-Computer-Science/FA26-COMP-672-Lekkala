@@ -86,4 +86,24 @@ The project will use publicly available data according to its usage conditions. 
 
 ## Project Status
 
-Development in progress. Experimental results will be added after implementation and evaluation.
+Dataset Exploration and Preparation — Completed
+
+Initialized the project repository and documented research objectives.
+
+Configured the Python development environment using Google Colab.
+
+Loaded and explored the SQuAD 2.0 dataset.
+
+Analyzed answerable and unanswerable question distributions.
+
+Generated dataset visualizations.
+
+Prepared 100 development questions and 200 test questions.
+
+Constructed a fixed retrieval corpus containing 1,204 unique passages.
+
+Verified zero article and question overlap between development and test datasets.
+
+Saved experimental configurations and dependency versions.
+
+Uploaded the dataset exploration notebook and supporting files to GitHub.
