@@ -86,24 +86,18 @@ The project will use publicly available data according to its usage conditions. 
 
 ## Project Status
 
-Dataset Exploration and Preparation — Completed
+Status: Completed
 
-Initialized the project repository and documented research objectives.
+Implemented TF-IDF vectorization using unigram and bigram features.
 
-Configured the Python development environment using Google Colab.
+Indexed 1,204 passages with 90,223 vocabulary features.
 
-Loaded and explored the SQuAD 2.0 dataset.
+Implemented cosine similarity-based top-3 retrieval.
 
-Analyzed answerable and unanswerable question distributions.
+Evaluated retrieval performance using the development dataset.
 
-Generated dataset visualizations.
+Achieved MRR@3 of 0.890, Recall@3 of 0.920, and Hit@1 of 0.860.
 
-Prepared 100 development questions and 200 test questions.
+Identified retrieval limitations through an initial failure example.
 
-Constructed a fixed retrieval corpus containing 1,204 unique passages.
-
-Verified zero article and question overlap between development and test datasets.
-
-Saved experimental configurations and dependency versions.
-
-Uploaded the dataset exploration notebook and supporting files to GitHub.
+Saved evaluation predictions, metrics, configurations, and performance visualizations.
