@@ -1,0 +1,12 @@
+{
+    "method": "TF-IDF",
+    "split": "development",
+    "total_questions": 100,
+    "answerable_questions": 50,
+    "MRR@3": 0.89,
+    "Recall@3": 0.92,
+    "Precision@3": 0.30666666666666664,
+    "Hit@1": 0.86,
+    "average_retrieval_time_seconds": 0.004947921390030387,
+    "index_creation_time_seconds": 0.8600299929998982
+}

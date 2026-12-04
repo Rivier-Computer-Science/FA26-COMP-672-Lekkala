@@ -1,0 +1,16 @@
+{
+    "method": "TF-IDF",
+    "seed": 42,
+    "top_k": 3,
+    "lowercase": true,
+    "stop_words": "english",
+    "ngram_range": [
+        1,
+        2
+    ],
+    "sublinear_tf": true,
+    "similarity": "cosine",
+    "corpus_size": 1204,
+    "vocabulary_size": 90223,
+    "scikit_learn_version": "1.6.1"
+}
