@@ -1,0 +1,19 @@
+{
+    "method": "Semantic Retrieval",
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": null,
+    "seed": 42,
+    "top_k": 3,
+    "device": "cpu",
+    "embedding_dimension": 384,
+    "max_sequence_length": 256,
+    "batch_size": 32,
+    "normalize_embeddings": true,
+    "similarity": "cosine",
+    "corpus_size": 1204,
+    "sentence_transformers_version": "5.7.0",
+    "transformers_version": "5.24.1",
+    "torch_version": "2.14.1+cpu",
+    "numpy_version": "2.4.6",
+    "python_version": "3.13.18"
+}

@@ -1,0 +1,33 @@
+{
+    "qa_model": "deepset/minilm-uncased-squad2",
+    "qa_model_revision": "934656cdda79824eabf503ed56e15c01ddbdbe3f",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "seed": 42,
+    "device": "cpu",
+    "top_k": 3,
+    "confidence_threshold": 0.5,
+    "threshold_candidates": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+    ],
+    "threshold_selection": "Mean development overall reliability",
+    "threshold_tie_break": "Higher confidence threshold",
+    "maximum_retrieval_calls": 1,
+    "maximum_qa_calls": 3,
+    "maximum_total_tool_calls": 4,
+    "handle_impossible_answer": true,
+    "require_valid_evidence_span": true,
+    "transformers_version": "4.57.3",
+    "sentence_transformers_version": "5.1.2",
+    "huggingface_hub_version": "0.36.2",
+    "torch_version": "2.14.1+cpu",
+    "python_version": "3.13.18"
+}
