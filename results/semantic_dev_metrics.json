@@ -1,0 +1,13 @@
+{
+    "method": "Semantic Retrieval",
+    "split": "development",
+    "total_questions": 100,
+    "answerable_questions": 50,
+    "MRR@3": 0.6866666666666665,
+    "Recall@3": 0.76,
+    "Precision@3": 0.25333333333333335,
+    "Hit@1": 0.64,
+    "average_retrieval_time_seconds": 0.02851278364999871,
+    "index_creation_time_seconds": 157.2566761799999,
+    "model_loading_time_seconds": 5.139180482000029
+}

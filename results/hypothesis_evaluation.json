@@ -1,0 +1,7 @@
+{
+    "mrr_difference": -0.135,
+    "supported_accuracy_difference": -0.07000000000000006,
+    "required_mrr_improvement": 0.05,
+    "success_criterion_met": false,
+    "confidence_threshold": 0.5
+}

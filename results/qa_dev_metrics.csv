@@ -1,0 +1,3 @@
+method,total_questions,supported_answer_accuracy,abstention_accuracy,overall_reliability,exact_match,token_f1,coverage,unsupported_answer_rate_on_unanswerable,average_retrieval_time_seconds,average_execution_time_seconds,average_tool_calls
+tfidf,100,0.48,0.94,0.71,0.72,0.73,0.31,0.06,0.01596207919000335,1.0458253707599852,4.0
+semantic,100,0.38,0.94,0.66,0.67,0.6766666666666665,0.27,0.06,0.03036083140998471,0.7537496974200166,4.0

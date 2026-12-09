@@ -1,0 +1,8 @@
+failure_category,semantic,tfidf
+Answer Extraction Failure,3,3
+Correct Abstention,81,78
+Incorrect Abstention,27,27
+Incorrect Answer on Unanswerable Question,19,22
+Incorrect Evidence Selection,4,5
+Retrieval Failure,18,10
+Successful Supported Answer,48,55

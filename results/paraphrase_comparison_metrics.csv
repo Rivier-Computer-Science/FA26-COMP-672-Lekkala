@@ -1,0 +1,5 @@
+method,questions,MRR@3,Recall@3,supported_answer_accuracy,exact_match,token_f1,coverage,question_type
+tfidf,20,0.7916666666666666,0.9,0.5,0.5,0.5333333333333333,0.65,Original
+semantic,20,0.65,0.8,0.4,0.4,0.4333333333333333,0.55,Original
+tfidf,20,0.8083333333333332,0.9,0.5,0.5,0.5333333333333333,0.65,Paraphrased
+semantic,20,0.6166666666666666,0.75,0.35,0.4,0.4533333333333333,0.6,Paraphrased
